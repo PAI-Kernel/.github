@@ -43,3 +43,17 @@ The main project's source code is available under MIT OR Apache-2.0, and its
 framework documentation under CC BY 4.0; consult its
 [license overview](https://github.com/PAI-Kernel/pai-kernel/blob/main/LICENSE-OVERVIEW.md)
 and the applicable file notices. Other repositories retain their own terms.
+
+## Rights and names
+
+Each linked publication, specification, software repository and data
+artifact retains its own applicable licence and notices. This profile
+does not extend those terms to other material or grant rights in names,
+logos or project marks. Existing permissions and lawful descriptive
+references remain unaffected.
+
+The main project's licence overview does not license this profile or
+other repositories by association.
+
+A GitHub Verified domain indicates GitHub's domain-control verification;
+it does not certify a product, a claim, or conformance to a specification.
